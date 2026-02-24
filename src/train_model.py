@@ -89,5 +89,5 @@ loss, acc = model.evaluate(X_test, Y_test)
 print("Test Accuracy:", acc)
 
 # Save model
-model.save("face_mask_model_strong.h5")
+model.save("model/face_mask_model_strong.h5")
 print("Model saved as face_mask_model_strong.h5")
